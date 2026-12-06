@@ -70,6 +70,9 @@ Three components were refactored to consume the centralised theme:
 5. To run in a browser:
 
    `npx expo start --web`
+   
+## Application Preview
+![Student Dashboard](assets/dashboard.png)
 
 ## Author
 Toyin-OD
