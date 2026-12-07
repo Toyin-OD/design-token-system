@@ -1,5 +1,5 @@
-import InvestmentDashboard from './task2-Flexbox/InvestmentDashboard';
+import ListPerformance from './task1-List/ListPerformance';
 
 export default function App() {
-  return <InvestmentDashboard />;
+  return <ListPerformance />;
 }
